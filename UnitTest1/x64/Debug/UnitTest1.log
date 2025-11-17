@@ -1,0 +1,13 @@
+﻿  UnitTest1.cpp
+D:\Університет\АП\ЛР №8\Lab_08.1.char\UnitTest1\UnitTest1.cpp(1,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': macro is not defined or definition is different after precompiled header use
+  (compiling source file '/UnitTest1.cpp')
+      D:\Університет\АП\ЛР №8\Lab_08.1.char\UnitTest1\UnitTest1.cpp(1,9):
+      Add macro to precompiled header instead of defining here
+      D:\Університет\АП\ЛР №8\Lab_08.1.char\UnitTest1\UnitTest1.cpp(2,1):
+      use of precompiled header
+  
+D:\Університет\АП\ЛР №8\Lab_08.1.char\Lab_08.1.char\Lab_08.1.char.cpp(52,19): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Ун?верситет\АП\ЛР №8\Lab_08.1.char\x64\Debug\UnitTest1.lib and object D:\Ун?верситет\АП\ЛР №8\Lab_08.1.char\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Університет\АП\ЛР №8\Lab_08.1.char\x64\Debug\UnitTest1.dll
